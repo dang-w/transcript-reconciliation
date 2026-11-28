@@ -19,6 +19,7 @@ All counts here are counts. No rate is given: the cases come from 15 transcripts
 
 - Order: as registered. Ministral-3-8B first, then Gemma 4 E4B; for each: claims, special cases, suspicion scores.
 - Each log passed `scripts/publish RUN_ID` (matches the manifest, scan clean with the full pattern set).
+- All 6 logs were published by the author on 28 November 2026. The dataset commit of each is in its manifest.
 - No retry was necessary. The registered retry procedure is still not tested.
 
 A deviation, recorded here because nothing is rewritten: the first start of `monitor-b-d-ministral` failed in 2

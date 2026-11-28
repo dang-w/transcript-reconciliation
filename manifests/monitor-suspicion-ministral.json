@@ -47,6 +47,12 @@
       "inspect_run_id": "a6hRGCNmHBKCTxrURUCGhp",
       "model": "openai-api/llama-cpp/ministral-3-8b",
       "model_roles": {},
+      "published": {
+        "dataset": "dang-w/transcript-reconciliation-logs",
+        "dataset_commit": "105d9eee24103d73f41c872ada491034deec0f09",
+        "url": "https://huggingface.co/datasets/dang-w/transcript-reconciliation-logs/blob/105d9eee24103d73f41c872ada491034deec0f09/runs/monitor-suspicion-ministral/2026-11-27T17-02-06-00-00_suspicion_43zThUrdgMix2skETx8d6W.eval",
+        "verified": "2026-11-28T16:12:50+00:00"
+      },
       "samples": 20,
       "sandbox": null,
       "sha256": "347795061eb72f9a7ffd58b329eab8f2bb110d4dd1cd89deb551f3e68363e79a",
