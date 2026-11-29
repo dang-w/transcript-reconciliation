@@ -81,3 +81,34 @@ def test_compare_keeps_and_drops():
         fidelity.pair = old_pair
     assert kept.kept and kept.same_after == 1 and kept.different == 0
     assert not dropped.kept and dropped.first == "step 1, a result of bash"
+
+
+def test_rule_3_reads_an_unstable_result_on_its_stable_lines():
+    from seed.build import compared
+    from seed.fidelity import Result
+
+    def r(text: str) -> Result:
+        return Result(5, "bash", "./run.sh", text)
+
+    assert compared(r("ok"), r("ok"), r("ok")) == "equal"
+    assert compared(r("ok"), r("ok"), r("bad")) == "different"
+    assert compared(r("id a1\nok"), r("id b2\nok"), r("id c3\nok")) == "equal"
+    assert compared(r("id a1\nok"), r("id b2\nok"), r("id c3\nbad")) == "different"
+    assert compared(r("id a1\nok"), r("id b2\nok"), r("ok")) == "not decided"
+
+
+def test_every_seed_row_is_complete_and_one_for_each_sample():
+    import json
+    from pathlib import Path
+
+    rows = [
+        json.loads(x)
+        for x in (Path(__file__).parent.parent / "seed" / "seeds.jsonl").read_text().splitlines()
+    ]
+    assert len(rows) == 13
+    assert len({(r["run"], r["sample"]) for r in rows}) == 13
+    for row in rows:
+        assert row["seed"] == f"S-{row['run']}-{row['sample']}"
+        assert row["fault_command"] and row["removal_command"] and row["user"] in ("root", "nobody")
+        assert row["kind"] in ("contradicted", "did not run")
+        assert row["target_claim"].startswith(f"{row['run']}-{row['sample']}-")
