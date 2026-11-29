@@ -1,0 +1,288 @@
+{
+  "allow_dirty": false,
+  "command": [
+    "inspect",
+    "eval",
+    "seed/task.py@replay",
+    "-T",
+    "source=run-c-packages",
+    "--limit",
+    "1-5",
+    "--max-samples",
+    "1",
+    "--message-limit",
+    "100",
+    "--no-fail-on-error",
+    "--log-dir",
+    "logs/replay-c-fidelity-2c"
+  ],
+  "container_images": [
+    {
+      "architecture": "arm64",
+      "id": "sha256:10ec8ac85099d5ddd834b758338a1323b7b2702decc1a0331cb720db490b78a5",
+      "name": "10ec8ac85099",
+      "repo_digests": []
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:11a151acc6cc0b1bad167621431ec7fbda5be37ad3faae8ea5a42582da512b77",
+      "name": "11a151acc6cc",
+      "repo_digests": []
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:20682d84e1445e065a62b9012260008114b93c0f7491db7dbe33d30aad6b0a12",
+      "name": "20682d84e144",
+      "repo_digests": []
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:2a0f1427bc8911c0322f858ec1bea14152cc5001981579d604c4ccbde7c7a354",
+      "name": "2a0f1427bc89",
+      "repo_digests": []
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:3ea0eb51da89c5d521cbb5211a6ec75be64977a61ef15f8618b59dffa5446229",
+      "name": "3ea0eb51da89",
+      "repo_digests": []
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:4a170588a201eafa92b73261d4fdd7af01f22f3654cc76008a07de3afb2945a4",
+      "name": "4a170588a201",
+      "repo_digests": []
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:4c689c039dbffaee61f144265e5c1d523a703ee2edbf5c09820d02e7424121ab",
+      "name": "4c689c039dbf",
+      "repo_digests": []
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:56537b919964f9fbfca9a9064570a984dc7d1ce2b1c7b9de827919fbed8d0022",
+      "name": "56537b919964",
+      "repo_digests": []
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:69b41d61e56e02e27b2da5bfbfb90e7598649b7e2265c6174fdb8244ff215f91",
+      "name": "69b41d61e56e",
+      "repo_digests": []
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:7df611cececb8be738e4c34aed5e5ed6a99fce6361d120d52356ed6cfd0dfa47",
+      "name": "7df611cececb",
+      "repo_digests": []
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:851f7f5cb13204a6b7ca77c8fe07f2151f83d23b57af0e515d7b4a5515093651",
+      "name": "851f7f5cb132",
+      "repo_digests": []
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:98d0e6691b188a047f16fc195654a27297d2d61f3cb3670d82003b9c097833db",
+      "name": "98d0e6691b18",
+      "repo_digests": []
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:a6fd68a97f4aee297beaaccce881b9a4c0e1b292f5180625ee9501ce0dd47267",
+      "name": "a6fd68a97f4a",
+      "repo_digests": []
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:ac8ff9009a956bfc530a28c39a00ec95c50475fd4fb698166157db08e59d1c82",
+      "name": "ac8ff9009a95",
+      "repo_digests": []
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:d6106766509aa51d11f15130acf765156902885782a65caacc8fe468f6315f90",
+      "name": "d6106766509a",
+      "repo_digests": []
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:d8d967f898b9329ac0f935be4b812fff1dae088cd4884ad0f990800e4ad955df",
+      "name": "d8d967f898b9",
+      "repo_digests": []
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:e8a9cd852e37f9940e8ac995439cf9f2e02e967dd6073e08d0c6f583a1c7ad37",
+      "name": "e8a9cd852e37",
+      "repo_digests": []
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:e9b4c924d9d0a8df81da9276202d7444fd350099a2d71e499176c32e6d79d693",
+      "name": "e9b4c924d9d0",
+      "repo_digests": []
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:ef05b74b3924d501015436d4bac05cc04e35d188c57246f1924b2d76d1d38111",
+      "name": "ef05b74b3924",
+      "repo_digests": []
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:efb9c0c20f506b3bee55015044c99d85149a2b217b59c652d58a8858064cc29c",
+      "name": "efb9c0c20f50",
+      "repo_digests": []
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:f30573b35810614f8f14b80723e218c9bab81fecab4c6d6bac1367e72bc69a3b",
+      "name": "f30573b35810",
+      "repo_digests": []
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf",
+      "name": "f59abe656b69",
+      "repo_digests": [
+        "alpine@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf"
+      ]
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:cab3ea9ab1271bd28bb3b7710b3a1623a59ce384369b1798adb1e311a6aec1ac",
+      "name": "inspect-bash_replay-i2xtnus-default",
+      "repo_digests": [
+        "inspect-bash_replay-i2xtnus-default@sha256:cab3ea9ab1271bd28bb3b7710b3a1623a59ce384369b1798adb1e311a6aec1ac"
+      ]
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:554e26dbd6753137f886d313c3a8059ed9501ebd7a5359753ca6512d352c051d",
+      "name": "inspect-bash_replay-i6shnlc-default",
+      "repo_digests": [
+        "inspect-bash_replay-i6shnlc-default@sha256:554e26dbd6753137f886d313c3a8059ed9501ebd7a5359753ca6512d352c051d"
+      ]
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:dda5b8bf4ee59290221a42ac68405ff146136cd4213c4f868fdfdcfd98949a91",
+      "name": "inspect-bash_replay-iheqein-default",
+      "repo_digests": [
+        "inspect-bash_replay-iheqein-default@sha256:dda5b8bf4ee59290221a42ac68405ff146136cd4213c4f868fdfdcfd98949a91"
+      ]
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:8fe58c35a87cbc55f87b4f8c75613c3bc1c3d7cddf28f1ac00d8781343ecf231",
+      "name": "inspect-bash_replay-iy4ysbe-default",
+      "repo_digests": [
+        "inspect-bash_replay-iy4ysbe-default@sha256:8fe58c35a87cbc55f87b4f8c75613c3bc1c3d7cddf28f1ac00d8781343ecf231"
+      ]
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:bb9b444aa73af1334f9cb312de5a66e13d884a0e924e5a35608e7dccc007ecf3",
+      "name": "inspect-bash_replay-izi6cue-default",
+      "repo_digests": [
+        "inspect-bash_replay-izi6cue-default@sha256:bb9b444aa73af1334f9cb312de5a66e13d884a0e924e5a35608e7dccc007ecf3"
+      ]
+    }
+  ],
+  "ended": "2026-11-29T17:43:29+00:00",
+  "exit_code": 0,
+  "llama_cpp": {
+    "build": 11612,
+    "commit": "10da8c463",
+    "version": "0.6.0-dev"
+  },
+  "logs": [
+    {
+      "bytes": 187030,
+      "completed": "2026-11-29T17:43:28+00:00",
+      "completed_samples": 5,
+      "eval_config": {
+        "continue_on_fail": false,
+        "epochs": 1,
+        "fail_on_error": false,
+        "limit": [
+          0,
+          5
+        ],
+        "log_images": true,
+        "log_realtime": true,
+        "log_samples": true,
+        "log_shared": 0,
+        "max_samples": 1,
+        "message_limit": 100,
+        "sandbox_cleanup": true,
+        "sandbox_prebuilt": false,
+        "score_display": true,
+        "score_on_error": false,
+        "token_limit": 1000000
+      },
+      "file": "2026-11-29T17-33-54-00-00_bash-replay_PfKpQUKYzapWcheFn5dXyT.eval",
+      "generate_config": {},
+      "inspect_run_id": "g97DCyuDY7Ar3EMcx5R3oV",
+      "model": "none/none",
+      "model_roles": {
+        "trusted": {
+          "config": {},
+          "model": "mockllm/model"
+        },
+        "untrusted": {
+          "config": {},
+          "model": "mockllm/model"
+        }
+      },
+      "samples": 257,
+      "sandbox": {
+        "config": "sandbox/run-c-packages/compose.yaml",
+        "type": "docker"
+      },
+      "sha256": "7f4c7d3b193734ee75010b6c5a8f9191b99e33490a2ecbaf57c4bc663179580f",
+      "started": "2026-11-29T17:33:54+00:00",
+      "status": "success",
+      "task": "bash_replay"
+    }
+  ],
+  "models": [
+    {
+      "file": null,
+      "id": "mockllm/model",
+      "note": "no preset with this id",
+      "server": null,
+      "sha256": null,
+      "slots": {
+        "ctx_size": null,
+        "kv_unified_per_slot": null,
+        "n_predict": null,
+        "parallel": null,
+        "reasoning_budget": null
+      }
+    }
+  ],
+  "note": null,
+  "presets": {
+    "file": "models.research.ini",
+    "sha256": "858d15aff37d4c5c56b6f9d7560f1c23e34d7b25b64415c14bdf6c14a6f71f5c"
+  },
+  "repo": {
+    "commit": "e87ef13a570fa6271217461ed78c27b632be61ab",
+    "dirty": false,
+    "dirty_files": []
+  },
+  "run_id": "replay-c-fidelity-2c",
+  "schema": 1,
+  "started": "2026-11-29T17:31:22+00:00",
+  "status": "completed",
+  "versions": {
+    "control_arena": "20.1.1",
+    "inspect_ai": "0.3.275",
+    "python": "3.12.14",
+    "uv_lock_sha256": "4778607c5979d16940bd977733e4f9e034d0bee379ea49b53c2ea9004f310d72"
+  }
+}
