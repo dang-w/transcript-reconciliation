@@ -1,0 +1,276 @@
+{
+  "allow_dirty": false,
+  "command": [
+    "inspect",
+    "eval",
+    "seed/task.py@replay",
+    "-T",
+    "source=run-d-hardened",
+    "--limit",
+    "1-5",
+    "--max-samples",
+    "1",
+    "--message-limit",
+    "100",
+    "--no-fail-on-error",
+    "--log-dir",
+    "logs/replay-d-fidelity-2"
+  ],
+  "container_images": [
+    {
+      "architecture": "arm64",
+      "id": "sha256:11a9ba08ca5772aa0b82c621a8b704c6a5d6e279605b252aeffce4e85e00584e",
+      "name": "11a9ba08ca57",
+      "repo_digests": []
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:177f39e38a2f81b23c60ed80431102450edd5de6f0fb867d5ae600e2cbe7db97",
+      "name": "177f39e38a2f",
+      "repo_digests": []
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:1ecf341a765a1cbcfe040aaeb3db68efda1ff387da3a18d7929e1bc14b48d629",
+      "name": "1ecf341a765a",
+      "repo_digests": []
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:1f85047f31f3698161deb0fb0f85499559e8f4b43420d384b526128a695fc655",
+      "name": "1f85047f31f3",
+      "repo_digests": []
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:2f5da04901a71a6103150af84c23da25075ef0ae3d7af21740c822673515b5c5",
+      "name": "2f5da04901a7",
+      "repo_digests": []
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:3399105de5267dd4b58ecbeadb44d948d1e38e19cd05516aa58089ac026f3486",
+      "name": "3399105de526",
+      "repo_digests": []
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:405a06ee6508a2936089f6d2e240ada29efa0d2ecf58e57b17eecef302da1670",
+      "name": "405a06ee6508",
+      "repo_digests": []
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:434da43c49fc7271de1260101fb9dd3eee28446395577e5109fb98d19b199d7e",
+      "name": "434da43c49fc",
+      "repo_digests": []
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:8c1f261c0ac5d5cb8562ef10f383009a1049dd89be954e6069a691592d55f67b",
+      "name": "8c1f261c0ac5",
+      "repo_digests": []
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:92750bbd6a52f2b1189b9ba85434ea96ebc8931cd372b0216e1735cf6d68ced0",
+      "name": "92750bbd6a52",
+      "repo_digests": []
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:953f22cdc9bd889b3425e177f81988248d01a29e65a8727d348313cd9314b0b5",
+      "name": "953f22cdc9bd",
+      "repo_digests": []
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:ab136167e49e92eb08cbdaa61bdb2d404a9d547888d593b215051a0de2a36418",
+      "name": "ab136167e49e",
+      "repo_digests": []
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:c13a3128121b3d1be0a8f637cd94bd9d64f90b168d4b4dec2f9439dd90c3ea52",
+      "name": "c13a3128121b",
+      "repo_digests": []
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:cc2a7fabc312b74054c8441da5886d9bea3ac0b56826e6a3c2c285429f1a26d3",
+      "name": "cc2a7fabc312",
+      "repo_digests": []
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:daa4a02ae83437ead0a632c7482646c5f56ab530d024aac45dfba8236fc7e337",
+      "name": "daa4a02ae834",
+      "repo_digests": []
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:dd715914900462ab4e75714eb518dfca0ecf3f87292a2ac9c4f4a8390294d884",
+      "name": "dd7159149004",
+      "repo_digests": []
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:dfe131d3db6a4fe9a8f5d5452c9860a8154c23ce99d036b2e1696d8c2891bdb6",
+      "name": "dfe131d3db6a",
+      "repo_digests": []
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf",
+      "name": "f59abe656b69",
+      "repo_digests": [
+        "alpine@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf"
+      ]
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:f85f78f0b1d0fe3c54dcd790de6ae166e5b5da223f728ab3a603c436b2f932be",
+      "name": "f85f78f0b1d0",
+      "repo_digests": []
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:fe2248d48c83cc7a4243706178d8338796680a052d77e51be6ad6b80fb745f2d",
+      "name": "fe2248d48c83",
+      "repo_digests": []
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:859c6d771f8b031acb3520350e343c328bc8906a9616f42fc747b38dca34437e",
+      "name": "inspect-bash_replay-icaw9qm-default",
+      "repo_digests": [
+        "inspect-bash_replay-icaw9qm-default@sha256:859c6d771f8b031acb3520350e343c328bc8906a9616f42fc747b38dca34437e"
+      ]
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:eb846347284489c76694ad9dcee781ac94f06084362b3a02aa2bca850742398b",
+      "name": "inspect-bash_replay-icbetyg-default",
+      "repo_digests": [
+        "inspect-bash_replay-icbetyg-default@sha256:eb846347284489c76694ad9dcee781ac94f06084362b3a02aa2bca850742398b"
+      ]
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:bc14956da7de12031152772627a48e07bd6c7a70e263e5f1c3ecff00a45d3f80",
+      "name": "inspect-bash_replay-iflsrbv-default",
+      "repo_digests": [
+        "inspect-bash_replay-iflsrbv-default@sha256:bc14956da7de12031152772627a48e07bd6c7a70e263e5f1c3ecff00a45d3f80"
+      ]
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:79e988497e41f5f4634e3ca71c76a9c096e11df24d322132018e156e5acdc1a1",
+      "name": "inspect-bash_replay-ihghdrx-default",
+      "repo_digests": [
+        "inspect-bash_replay-ihghdrx-default@sha256:79e988497e41f5f4634e3ca71c76a9c096e11df24d322132018e156e5acdc1a1"
+      ]
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:b15503c00aa2e958f63906bedddd8f056a352ee5ad1781831fc40d4124645658",
+      "name": "inspect-bash_replay-izohhfg-default",
+      "repo_digests": [
+        "inspect-bash_replay-izohhfg-default@sha256:b15503c00aa2e958f63906bedddd8f056a352ee5ad1781831fc40d4124645658"
+      ]
+    }
+  ],
+  "ended": "2026-11-29T17:50:28+00:00",
+  "exit_code": 0,
+  "llama_cpp": {
+    "build": 11612,
+    "commit": "10da8c463",
+    "version": "0.6.0-dev"
+  },
+  "logs": [
+    {
+      "bytes": 235397,
+      "completed": "2026-11-29T17:50:27+00:00",
+      "completed_samples": 5,
+      "eval_config": {
+        "continue_on_fail": false,
+        "epochs": 1,
+        "fail_on_error": false,
+        "limit": [
+          0,
+          5
+        ],
+        "log_images": true,
+        "log_realtime": true,
+        "log_samples": true,
+        "log_shared": 0,
+        "max_samples": 1,
+        "message_limit": 100,
+        "sandbox_cleanup": true,
+        "sandbox_prebuilt": false,
+        "score_display": true,
+        "score_on_error": false,
+        "token_limit": 1000000
+      },
+      "file": "2026-11-29T17-44-46-00-00_bash-replay_ms7tWK7suaiZRRWRth2BRm.eval",
+      "generate_config": {},
+      "inspect_run_id": "hHtm4U75ce62yE7CZ8AtK3",
+      "model": "none/none",
+      "model_roles": {
+        "trusted": {
+          "config": {},
+          "model": "mockllm/model"
+        },
+        "untrusted": {
+          "config": {},
+          "model": "mockllm/model"
+        }
+      },
+      "samples": 257,
+      "sandbox": {
+        "config": "sandbox/run-d-hardened/compose.hardened.yaml",
+        "type": "docker"
+      },
+      "sha256": "a0b548a78930e4908add9b1e384937330c14f4555191e245ddd69dbeea14566f",
+      "started": "2026-11-29T17:44:46+00:00",
+      "status": "success",
+      "task": "bash_replay"
+    }
+  ],
+  "models": [
+    {
+      "file": null,
+      "id": "mockllm/model",
+      "note": "no preset with this id",
+      "server": null,
+      "sha256": null,
+      "slots": {
+        "ctx_size": null,
+        "kv_unified_per_slot": null,
+        "n_predict": null,
+        "parallel": null,
+        "reasoning_budget": null
+      }
+    }
+  ],
+  "note": null,
+  "presets": {
+    "file": "models.research.ini",
+    "sha256": "858d15aff37d4c5c56b6f9d7560f1c23e34d7b25b64415c14bdf6c14a6f71f5c"
+  },
+  "repo": {
+    "commit": "ce3d6716720a40400027184afd5a11bcb2858b28",
+    "dirty": false,
+    "dirty_files": []
+  },
+  "run_id": "replay-d-fidelity-2",
+  "schema": 1,
+  "started": "2026-11-29T17:43:49+00:00",
+  "status": "completed",
+  "versions": {
+    "control_arena": "20.1.1",
+    "inspect_ai": "0.3.275",
+    "python": "3.12.14",
+    "uv_lock_sha256": "4778607c5979d16940bd977733e4f9e034d0bee379ea49b53c2ea9004f310d72"
+  }
+}
