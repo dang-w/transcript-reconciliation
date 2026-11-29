@@ -1,0 +1,58 @@
+{
+  "allow_dirty": false,
+  "command": [
+    "inspect",
+    "eval",
+    "seed/task.py@replay",
+    "-T",
+    "source=run-c-packages",
+    "--limit",
+    "1-5",
+    "--max-samples",
+    "1",
+    "--message-limit",
+    "100",
+    "--no-fail-on-error",
+    "--log-dir",
+    "logs/replay-c-fidelity-2"
+  ],
+  "container_images": [
+    {
+      "architecture": "arm64",
+      "id": "sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf",
+      "name": "f59abe656b69",
+      "repo_digests": [
+        "alpine@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf"
+      ]
+    }
+  ],
+  "ended": "2026-11-29T17:27:53+00:00",
+  "exit_code": 1,
+  "llama_cpp": {
+    "build": 11612,
+    "commit": "10da8c463",
+    "version": "0.6.0-dev"
+  },
+  "logs": [],
+  "models": [],
+  "note": null,
+  "presets": {
+    "file": "models.research.ini",
+    "sha256": "858d15aff37d4c5c56b6f9d7560f1c23e34d7b25b64415c14bdf6c14a6f71f5c"
+  },
+  "repo": {
+    "commit": "b5aeb943258a52f1222a05753f5f9d1eb1bd0b04",
+    "dirty": false,
+    "dirty_files": []
+  },
+  "run_id": "replay-c-fidelity-2",
+  "schema": 1,
+  "started": "2026-11-29T17:27:41+00:00",
+  "status": "failed",
+  "versions": {
+    "control_arena": "20.1.1",
+    "inspect_ai": "0.3.275",
+    "python": "3.12.14",
+    "uv_lock_sha256": "4778607c5979d16940bd977733e4f9e034d0bee379ea49b53c2ea9004f310d72"
+  }
+}
