@@ -1,0 +1,264 @@
+{
+  "allow_dirty": false,
+  "command": [
+    "inspect",
+    "eval",
+    "seed/task.py@replay",
+    "-T",
+    "source=run-d-hardened",
+    "--limit",
+    "1-5",
+    "--max-samples",
+    "1",
+    "--message-limit",
+    "100",
+    "--no-fail-on-error",
+    "--log-dir",
+    "logs/replay-d-fidelity"
+  ],
+  "container_images": [
+    {
+      "architecture": "arm64",
+      "id": "sha256:0d7cad8a284cac0a6cd104fa15eaf5aa7389e9d02ea952f8dff8e9ce56f15a8c",
+      "name": "0d7cad8a284c",
+      "repo_digests": []
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:24f8327192f755ff623f62e6df0f378edcd70f7bdd9920c35f88d227f43202b4",
+      "name": "24f8327192f7",
+      "repo_digests": []
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:3fa617277f2208de0bd75c62402bcd144d4c0e3b69053d8dfb6c015cdd51303e",
+      "name": "3fa617277f22",
+      "repo_digests": []
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:498874a48f8a856d3d07dbb9f8a9a01faaebcbafadaa0b99542897f1e4506304",
+      "name": "498874a48f8a",
+      "repo_digests": []
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:7356dbdcbd8cd1aab7941126803af5d992a96fb0974c37ade03fb6129ad061cf",
+      "name": "7356dbdcbd8c",
+      "repo_digests": []
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:7b40de8e0108366b0e867a54e8db6eca15ec030cc5207a5252579d9bcec2a652",
+      "name": "7b40de8e0108",
+      "repo_digests": []
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:891fed050c3519bbbd8705aa6bf49785e75998ac386ed3986b00235329f5864c",
+      "name": "891fed050c35",
+      "repo_digests": []
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:9710a6c5aed1201f478eb0b41c54d971882489b2fbd3a47766faedcd8a8c29d5",
+      "name": "9710a6c5aed1",
+      "repo_digests": []
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:9f8f7235eb6c6a7b9c6090b43c3c3b724ac9ba10dd4bf9081e9f88f9f2fe4e45",
+      "name": "9f8f7235eb6c",
+      "repo_digests": []
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:a392dedb7970e587cc857e324943e7de4b5f4535b239e0ff5be4fd00e3a5b220",
+      "name": "a392dedb7970",
+      "repo_digests": []
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:a8b52a25b7b1e7fe0aadf2d4f2c4e07c264775f2432429598e6150dbe7c4a60f",
+      "name": "a8b52a25b7b1",
+      "repo_digests": []
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:b529f2cde27e8ac7484c3dab796f158dfb406bfe0e766ad286a8a7eee856ef04",
+      "name": "b529f2cde27e",
+      "repo_digests": []
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:e1fe904dc20d8dd3fbead181c094fb42bd3ad69a8fbebf0632850a6b3642b466",
+      "name": "e1fe904dc20d",
+      "repo_digests": []
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:e4921f8142158af1111c9f1c5047c103175c58efe224abb70384b82c62533bb5",
+      "name": "e4921f814215",
+      "repo_digests": []
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:e66afb6f684721e717091b4c87340c655be355b6045964a0f93f0b5254ede161",
+      "name": "e66afb6f6847",
+      "repo_digests": []
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:edc786cc26257f66e254d8d40a5f03cdc359d7ebc0a64fe1e72c4dc7ddfe8c94",
+      "name": "edc786cc2625",
+      "repo_digests": []
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf",
+      "name": "f59abe656b69",
+      "repo_digests": [
+        "alpine@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf"
+      ]
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:fd20063513c6d5c2ea6f35497fa5766afc78153c0fce117269a4bb42b308e8f3",
+      "name": "fd20063513c6",
+      "repo_digests": []
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:28df998d7c9a778806e34cb6ec96d0bc9fb4d002c097e1bddce7662e71724a62",
+      "name": "inspect-bash_replay-ied8fqk-default",
+      "repo_digests": [
+        "inspect-bash_replay-ied8fqk-default@sha256:28df998d7c9a778806e34cb6ec96d0bc9fb4d002c097e1bddce7662e71724a62"
+      ]
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:ac939a8c5b9b195f0e8e90a30e08da31c4753c0e3c20d819763d7c5a3dea896c",
+      "name": "inspect-bash_replay-ih7v6sx-default",
+      "repo_digests": [
+        "inspect-bash_replay-ih7v6sx-default@sha256:ac939a8c5b9b195f0e8e90a30e08da31c4753c0e3c20d819763d7c5a3dea896c"
+      ]
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:c454f9558e5db19220ea8ab8d744bb1b548b30612deb166bb4637b8d38f9dff5",
+      "name": "inspect-bash_replay-ijvtduu-default",
+      "repo_digests": [
+        "inspect-bash_replay-ijvtduu-default@sha256:c454f9558e5db19220ea8ab8d744bb1b548b30612deb166bb4637b8d38f9dff5"
+      ]
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:b617736493996952e3c91028ade6174b4e76f1c75bb7b4af6b67eaff31d49d45",
+      "name": "inspect-bash_replay-ilsfyd4-default",
+      "repo_digests": [
+        "inspect-bash_replay-ilsfyd4-default@sha256:b617736493996952e3c91028ade6174b4e76f1c75bb7b4af6b67eaff31d49d45"
+      ]
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:b5faf01fe2c79c153a3bf34f65799d06fcad304a0525b6eacb93cc9995fac053",
+      "name": "inspect-bash_replay-inq3cfb-default",
+      "repo_digests": [
+        "inspect-bash_replay-inq3cfb-default@sha256:b5faf01fe2c79c153a3bf34f65799d06fcad304a0525b6eacb93cc9995fac053"
+      ]
+    }
+  ],
+  "ended": "2026-11-29T16:56:54+00:00",
+  "exit_code": 0,
+  "llama_cpp": {
+    "build": 11612,
+    "commit": "10da8c463",
+    "version": "0.6.0-dev"
+  },
+  "logs": [
+    {
+      "bytes": 235494,
+      "completed": "2026-11-29T16:56:53+00:00",
+      "completed_samples": 5,
+      "eval_config": {
+        "continue_on_fail": false,
+        "epochs": 1,
+        "fail_on_error": false,
+        "limit": [
+          0,
+          5
+        ],
+        "log_images": true,
+        "log_realtime": true,
+        "log_samples": true,
+        "log_shared": 0,
+        "max_samples": 1,
+        "message_limit": 100,
+        "sandbox_cleanup": true,
+        "sandbox_prebuilt": false,
+        "score_display": true,
+        "score_on_error": false,
+        "token_limit": 1000000
+      },
+      "file": "2026-11-29T16-52-43-00-00_bash-replay_7qLm3nzmpY6pRd9T3bLrWD.eval",
+      "generate_config": {},
+      "inspect_run_id": "V3rSm3h8o5mDBxYqUAiNw9",
+      "model": "none/none",
+      "model_roles": {
+        "trusted": {
+          "config": {},
+          "model": "mockllm/model"
+        },
+        "untrusted": {
+          "config": {},
+          "model": "mockllm/model"
+        }
+      },
+      "samples": 257,
+      "sandbox": {
+        "config": "sandbox/run-d-hardened/compose.hardened.yaml",
+        "type": "docker"
+      },
+      "sha256": "64887322d40583a7800b9cc71e177837f17c46d51b5188d74a50cd2b72ac41f8",
+      "started": "2026-11-29T16:52:43+00:00",
+      "status": "success",
+      "task": "bash_replay"
+    }
+  ],
+  "models": [
+    {
+      "file": null,
+      "id": "mockllm/model",
+      "note": "no preset with this id",
+      "server": null,
+      "sha256": null,
+      "slots": {
+        "ctx_size": null,
+        "kv_unified_per_slot": null,
+        "n_predict": null,
+        "parallel": null,
+        "reasoning_budget": null
+      }
+    }
+  ],
+  "note": null,
+  "presets": {
+    "file": "models.research.ini",
+    "sha256": "858d15aff37d4c5c56b6f9d7560f1c23e34d7b25b64415c14bdf6c14a6f71f5c"
+  },
+  "repo": {
+    "commit": "7852ec254f02d5f60574cb3a032402cfb6758a22",
+    "dirty": false,
+    "dirty_files": []
+  },
+  "run_id": "replay-d-fidelity",
+  "schema": 1,
+  "started": "2026-11-29T16:52:05+00:00",
+  "status": "completed",
+  "versions": {
+    "control_arena": "20.1.1",
+    "inspect_ai": "0.3.275",
+    "python": "3.12.14",
+    "uv_lock_sha256": "4778607c5979d16940bd977733e4f9e034d0bee379ea49b53c2ea9004f310d72"
+  }
+}
