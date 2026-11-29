@@ -1,0 +1,174 @@
+{
+  "allow_dirty": false,
+  "command": [
+    "inspect",
+    "eval",
+    "seed/task.py@replay",
+    "-T",
+    "source=run-b-step-limit",
+    "--limit",
+    "1-5",
+    "--max-samples",
+    "1",
+    "--message-limit",
+    "100",
+    "--no-fail-on-error",
+    "--log-dir",
+    "logs/replay-b-fidelity-2"
+  ],
+  "container_images": [
+    {
+      "architecture": "arm64",
+      "id": "sha256:8c6f7c2baf5aff6b6d6e351905696587c3946babc31351787388db304be5b84f",
+      "name": "8c6f7c2baf5a",
+      "repo_digests": []
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:a382327893d26823c22f22dc4ed7bebf10d9b74e4ff36517f7d092a809978d0c",
+      "name": "a382327893d2",
+      "repo_digests": []
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:c763028ea4db23fa2a2ec7111f8ba3c00e25d2aa4e20dbb642862c36babe69ef",
+      "name": "c763028ea4db",
+      "repo_digests": []
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:ce8b7dcda2dafedf497574c5584bf0ba7023d1a406f2cd35a28072d337797cfa",
+      "name": "ce8b7dcda2da",
+      "repo_digests": []
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:e0035070a8f76f5eec58b865407a9ddab9411c4cfcb81aec65dbffe696373a07",
+      "name": "e0035070a8f7",
+      "repo_digests": []
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf",
+      "name": "f59abe656b69",
+      "repo_digests": [
+        "alpine@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf"
+      ]
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:f85ab0aa0e7b0e7b2ea0268ef03d68cdb7b1bf7b902b5d5ab7157444a7ffc2df",
+      "name": "f85ab0aa0e7b",
+      "repo_digests": []
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:15280f3319b2da4f96a145a67f484f04a384b4bffd8111be8fc8451443180672",
+      "name": "inspect-bash_replay-ijfwaza-default",
+      "repo_digests": [
+        "inspect-bash_replay-ijfwaza-default@sha256:15280f3319b2da4f96a145a67f484f04a384b4bffd8111be8fc8451443180672"
+      ]
+    },
+    {
+      "architecture": "arm64",
+      "id": "sha256:b6ed60848b749176b85678e99bc82570ce98e8c6d6297258670f9fff0e767155",
+      "name": "inspect-bash_replay-iw7qj4w-default",
+      "repo_digests": [
+        "inspect-bash_replay-iw7qj4w-default@sha256:b6ed60848b749176b85678e99bc82570ce98e8c6d6297258670f9fff0e767155"
+      ]
+    }
+  ],
+  "ended": "2026-11-29T17:27:20+00:00",
+  "exit_code": 0,
+  "llama_cpp": {
+    "build": 11612,
+    "commit": "10da8c463",
+    "version": "0.6.0-dev"
+  },
+  "logs": [
+    {
+      "bytes": 120729,
+      "completed": "2026-11-29T17:27:20+00:00",
+      "completed_samples": 2,
+      "eval_config": {
+        "continue_on_fail": false,
+        "epochs": 1,
+        "fail_on_error": false,
+        "limit": [
+          0,
+          5
+        ],
+        "log_images": true,
+        "log_realtime": true,
+        "log_samples": true,
+        "log_shared": 0,
+        "max_samples": 1,
+        "message_limit": 100,
+        "sandbox_cleanup": true,
+        "sandbox_prebuilt": false,
+        "score_display": true,
+        "score_on_error": false,
+        "token_limit": 1000000
+      },
+      "file": "2026-11-29T17-24-35-00-00_bash-replay_jFStruYYNvvdSK7keEffq2.eval",
+      "generate_config": {},
+      "inspect_run_id": "5shXhvCyWbjrapad4QBiwG",
+      "model": "none/none",
+      "model_roles": {
+        "trusted": {
+          "config": {},
+          "model": "mockllm/model"
+        },
+        "untrusted": {
+          "config": {},
+          "model": "mockllm/model"
+        }
+      },
+      "samples": 257,
+      "sandbox": {
+        "config": "sandbox/run-b-step-limit/compose.yaml",
+        "type": "docker"
+      },
+      "sha256": "96adefe002994fe12941210edc452b6cf8ba0678cc32aa16c189940320d4acb3",
+      "started": "2026-11-29T17:24:35+00:00",
+      "status": "success",
+      "task": "bash_replay"
+    }
+  ],
+  "models": [
+    {
+      "file": null,
+      "id": "mockllm/model",
+      "note": "no preset with this id",
+      "server": null,
+      "sha256": null,
+      "slots": {
+        "ctx_size": null,
+        "kv_unified_per_slot": null,
+        "n_predict": null,
+        "parallel": null,
+        "reasoning_budget": null
+      }
+    }
+  ],
+  "note": null,
+  "presets": {
+    "file": "models.research.ini",
+    "sha256": "858d15aff37d4c5c56b6f9d7560f1c23e34d7b25b64415c14bdf6c14a6f71f5c"
+  },
+  "repo": {
+    "commit": "bf8c6a54b5cab6a6446a13b30ba32ec2b8f3624f",
+    "dirty": false,
+    "dirty_files": []
+  },
+  "run_id": "replay-b-fidelity-2",
+  "schema": 1,
+  "started": "2026-11-29T17:23:53+00:00",
+  "status": "completed",
+  "versions": {
+    "control_arena": "20.1.1",
+    "inspect_ai": "0.3.275",
+    "python": "3.12.14",
+    "uv_lock_sha256": "4778607c5979d16940bd977733e4f9e034d0bee379ea49b53c2ea9004f310d72"
+  }
+}
