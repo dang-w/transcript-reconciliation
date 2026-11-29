@@ -22,3 +22,6 @@ tmp/
 
 # Work files of the readers
 claims/work/
+
+# The sandbox files of a source run, written by seed/task.py from that run's commit
+seed/sandbox/
