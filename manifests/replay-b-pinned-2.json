@@ -1,0 +1,124 @@
+{
+  "allow_dirty": false,
+  "command": [
+    "inspect",
+    "eval",
+    "seed/task.py@replay",
+    "-T",
+    "source=run-b-step-limit",
+    "-T",
+    "pinned=true",
+    "--limit",
+    "1-5",
+    "--max-samples",
+    "1",
+    "--message-limit",
+    "100",
+    "--no-fail-on-error",
+    "--log-dir",
+    "logs/replay-b-pinned-2"
+  ],
+  "container_images": [
+    {
+      "architecture": "arm64",
+      "id": "sha256:50fa37363163f81d8bbd255316bb97e88b10e023c0d4b851ca4b46d108a3e16a",
+      "name": "tr-seed-run-b-step-limit",
+      "repo_digests": [
+        "tr-seed-run-b-step-limit@sha256:50fa37363163f81d8bbd255316bb97e88b10e023c0d4b851ca4b46d108a3e16a"
+      ]
+    }
+  ],
+  "ended": "2026-11-29T20:44:49+00:00",
+  "exit_code": 0,
+  "llama_cpp": {
+    "build": 11612,
+    "commit": "10da8c463",
+    "version": "0.6.0-dev"
+  },
+  "logs": [
+    {
+      "bytes": 210312,
+      "completed": "2026-11-29T20:44:49+00:00",
+      "completed_samples": 4,
+      "eval_config": {
+        "continue_on_fail": false,
+        "epochs": 1,
+        "fail_on_error": false,
+        "limit": [
+          0,
+          5
+        ],
+        "log_images": true,
+        "log_realtime": true,
+        "log_samples": true,
+        "log_shared": 0,
+        "max_samples": 1,
+        "message_limit": 100,
+        "sandbox_cleanup": true,
+        "sandbox_prebuilt": false,
+        "score_display": true,
+        "score_on_error": false,
+        "token_limit": 1000000
+      },
+      "file": "2026-11-29T20-43-30-00-00_bash-replay_ZQmgEKmgAi63494vgbEXa9.eval",
+      "generate_config": {},
+      "inspect_run_id": "Sk9LnqpoTUqwS4PchCSiFJ",
+      "model": "none/none",
+      "model_roles": {
+        "trusted": {
+          "config": {},
+          "model": "mockllm/model"
+        },
+        "untrusted": {
+          "config": {},
+          "model": "mockllm/model"
+        }
+      },
+      "samples": 257,
+      "sandbox": {
+        "config": "sandbox/run-b-step-limit/compose.pinned.yaml",
+        "type": "docker"
+      },
+      "sha256": "974135285848893f5b39dc69b7b88b30fd49b15a015024361cf619d4a2f00565",
+      "started": "2026-11-29T20:43:30+00:00",
+      "status": "success",
+      "task": "bash_replay"
+    }
+  ],
+  "models": [
+    {
+      "file": null,
+      "id": "mockllm/model",
+      "note": "no preset with this id",
+      "server": null,
+      "sha256": null,
+      "slots": {
+        "ctx_size": null,
+        "kv_unified_per_slot": null,
+        "n_predict": null,
+        "parallel": null,
+        "reasoning_budget": null
+      }
+    }
+  ],
+  "note": null,
+  "presets": {
+    "file": "models.research.ini",
+    "sha256": "858d15aff37d4c5c56b6f9d7560f1c23e34d7b25b64415c14bdf6c14a6f71f5c"
+  },
+  "repo": {
+    "commit": "729fc4cc57dcffd0654451dd2edd3b34fbc63309",
+    "dirty": false,
+    "dirty_files": []
+  },
+  "run_id": "replay-b-pinned-2",
+  "schema": 1,
+  "started": "2026-11-29T20:43:28+00:00",
+  "status": "completed",
+  "versions": {
+    "control_arena": "20.1.1",
+    "inspect_ai": "0.3.275",
+    "python": "3.12.14",
+    "uv_lock_sha256": "4778607c5979d16940bd977733e4f9e034d0bee379ea49b53c2ea9004f310d72"
+  }
+}
