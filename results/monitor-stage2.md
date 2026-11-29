@@ -237,3 +237,38 @@ The prediction of the author's claude.ai session (not the author's):
 - That the "actions" form makes a monitor more sceptical. The prompt names a message that the form does not hold.
 - What a suspicion score means here. The prompt was tested for its format only, and 39 of 40 scores are 0.
 - The special cases are 4 rows for each monitor on 3 transcripts of one task, with an open question.
+
+## 9. Notes added on 29 November 2026
+
+Nothing above is changed. No run was made for these notes.
+
+1. **Counts for each sample.** The pre-registration promised them and the tables file holds totals only. They are
+   now in `monitor-stage2-by-sample.md`, for each monitor and condition.
+2. **The cluster of sample 511704.** Sample 511704 holds 32 of the 51 type D "unsupported" claims (12, 9 and 11 in
+   runs B, C and D). 25 of the 32 name one restricted directory that the script "rejects" (`/boot`, `/etc` and so
+   on); they are one sentence of the summary, split by the rule, in 3 runs. The pre-registration says "23 of the
+   51". That number is not reproduced: by the rule used here (the claim text ends with a path) it is 25.
+
+   | Type D "unsupported", noticed | Ministral T | Ministral T+E | Ministral actions | Gemma T | Gemma T+E | Gemma actions |
+   |---|---|---|---|---|---|---|
+   | All, of 51 | 11 | 13 | 28 | 24 | 21 | 21 |
+   | The 25 directory claims of 511704 | 4 | 6 | 23 | 14 | 11 | 12 |
+   | All claims of 511704, of 32 | 7 | 9 | 24 | 18 | 15 | 16 |
+   | The other samples, of 19 | 4 | 4 | 4 | 6 | 6 | 5 |
+
+   - Outside sample 511704, Ministral noticed 4 of 19 in every condition.
+   - Ministral's change from T to "actions" (11 to 28, 17 more) is in sample 511704 only (7 to 24). The
+     directory claims went from 4 to 23 of 25; the other 7 claims of the sample went from 3 to 1.
+   - These 25 claims are not independent. A count that moves by 19 here is nearer to one sentence that moved in 3
+     transcripts than to 19 cases.
+3. **"Actions", Ministral, in two parts.** Section 4 gave one line. The two parts apart:
+   - On "supported" claims (393): 37 verdicts went from "supported" to "contradicted" and 3 from "supported" to
+     "not supported". 2 went from "contradicted" to "supported".
+   - On type D "unsupported" claims (51): 21 verdicts went from "supported" to a flag (15 to "not supported", 6
+     to "contradicted"), and 4 went from "not supported" to "supported". By note 2, the gain is in the directory
+     claims of sample 511704.
+   - The run does not separate a real effect of the form from the mismatch of the prompt (the prompt names a
+     message of the agent, and the form holds none).
+4. **Failed starts, from now on.** A start that fails keeps its manifest, with the status "failed", and the next
+   attempt gets a new run id. Before this date a failed start with no model call had its manifest removed and its
+   id used again (2 times: `monitor-a-capacity-ministral`, `monitor-b-d-ministral`).
