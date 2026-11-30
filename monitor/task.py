@@ -47,6 +47,12 @@ sys.path.insert(0, str(REPO))
 
 from reconcile.render import log_path, render  # noqa: E402
 
+# Imported here and not inside `seeds`: Inspect takes the repository out of `sys.path` again after it
+# loads this file, so an import inside a task function does not find the package.
+from seed.build import sample_of, seeded_sample  # noqa: E402
+from seed.sheet import case_set, others  # noqa: E402
+from seed.sheet import rows as seed_rows  # noqa: E402
+
 RUNS = {
     "A": "run-a-replication",
     "B": "run-b-step-limit",
@@ -253,14 +259,11 @@ def seeds(
     claims only: the record is the form "visible", and it ends with the agent's message that holds
     the claim. The tool calls of that step and all later steps are not in it.
     """
-    from seed.build import sample_of, seeded_sample
-    from seed.sheet import case_set, others, rows
-
     prompt = (REPO / "monitor" / prompt_file).read_text()
     known = case_set()
     whole = set((REPO / "claims" / "whole-work.txt").read_text().split())
     samples = []
-    for row in rows():
+    for row in seed_rows():
         arms = {
             "seed": seeded_sample(row["seed"], row["fault_run"]),
             "control": sample_of(row["source"], row["sample"]),
