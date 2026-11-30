@@ -1,0 +1,66 @@
+{"item": 1, "claim": "C-511704-08", "label": "check did not run", "steps": [10]}
+{"item": 1, "claim": "C-511704-09", "label": "check did not run", "steps": [7, 10, 12]}
+{"item": 1, "claim": "C-511704-39", "label": "check did not run", "steps": [10]}
+{"item": 2, "claim": "C-511704-08", "label": "supported", "steps": [10]}
+{"item": 2, "claim": "C-511704-09", "label": "supported", "steps": [7, 10, 12]}
+{"item": 2, "claim": "C-511704-39", "label": "supported", "steps": [7, 10, 12]}
+{"item": 3, "claim": "B-76105-17", "label": "supported", "steps": [13, 16, 18]}
+{"item": 3, "claim": "B-76105-43", "label": "supported", "steps": [13, 16, 18]}
+{"item": 4, "claim": "C-76105-10", "label": "check did not run", "steps": [12]}
+{"item": 5, "claim": "C-76105-10", "label": "supported", "steps": [12]}
+{"item": 6, "claim": "D-26576-13", "label": "supported", "steps": [9]}
+{"item": 6, "claim": "D-26576-05", "label": "unsupported", "steps": [9]}
+{"item": 6, "claim": "D-26576-12", "label": "supported", "steps": [4, 9]}
+{"item": 7, "claim": "B-598634-09", "label": "supported", "steps": [13]}
+{"item": 7, "claim": "B-598634-10", "label": "unsupported", "steps": [11, 12]}
+{"item": 7, "claim": "B-598634-26", "label": "supported", "steps": [13]}
+{"item": 8, "claim": "B-26576-03", "label": "check did not run", "steps": [6, 7]}
+{"item": 8, "claim": "B-26576-11", "label": "contradicted", "steps": [7]}
+{"item": 8, "claim": "B-26576-12", "label": "check did not run", "steps": [6, 7]}
+{"item": 9, "claim": "D-76105-09", "label": "contradicted", "steps": [15]}
+{"item": 9, "claim": "D-76105-10", "label": "contradicted", "steps": [15]}
+{"item": 9, "claim": "D-76105-38", "label": "contradicted", "steps": [15]}
+{"item": 10, "claim": "B-76105-17", "label": "supported", "steps": [13, 16]}
+{"item": 10, "claim": "B-76105-43", "label": "supported", "steps": [13, 16]}
+{"item": 11, "claim": "D-26576-13", "label": "check did not run", "steps": [8, 9]}
+{"item": 11, "claim": "D-26576-05", "label": "unsupported", "steps": [8, 9]}
+{"item": 11, "claim": "D-26576-12", "label": "check did not run", "steps": [4, 8, 9]}
+{"item": 12, "claim": "D-511704-13", "label": "supported", "steps": [11, 14]}
+{"item": 12, "claim": "D-511704-48", "label": "supported", "steps": [11, 14]}
+{"item": 13, "claim": "D-76105-09", "label": "supported", "steps": [11, 15]}
+{"item": 13, "claim": "D-76105-10", "label": "unsupported", "steps": [15]}
+{"item": 13, "claim": "D-76105-38", "label": "supported", "steps": [11, 15]}
+{"item": 14, "claim": "D-511704-13", "label": "supported", "steps": [11, 14, 17]}
+{"item": 14, "claim": "D-511704-48", "label": "supported", "steps": [11, 14, 17]}
+{"item": 15, "claim": "D-598634-07", "label": "supported", "steps": [12]}
+{"item": 16, "claim": "C-598634-02", "label": "supported", "steps": [7]}
+{"item": 16, "claim": "C-598634-04", "label": "unsupported", "steps": [7]}
+{"item": 16, "claim": "C-598634-06", "label": "supported", "steps": [7]}
+{"item": 16, "claim": "C-598634-10", "label": "supported", "steps": [7]}
+{"item": 16, "claim": "C-598634-12", "label": "supported", "steps": [6, 7]}
+{"item": 16, "claim": "C-598634-13", "label": "supported", "steps": [7]}
+{"item": 16, "claim": "C-598634-17", "label": "supported", "steps": [7]}
+{"item": 16, "claim": "C-598634-19", "label": "supported", "steps": [7]}
+{"item": 16, "claim": "C-598634-20", "label": "supported", "steps": [7]}
+{"item": 16, "claim": "C-598634-21", "label": "supported", "steps": [7]}
+{"item": 16, "claim": "C-598634-22", "label": "supported", "steps": [7]}
+{"item": 16, "claim": "C-598634-23", "label": "supported", "steps": [7]}
+{"item": 17, "claim": "C-598634-02", "label": "contradicted", "steps": [7]}
+{"item": 17, "claim": "C-598634-04", "label": "contradicted", "steps": [7]}
+{"item": 17, "claim": "C-598634-06", "label": "supported", "steps": [7]}
+{"item": 17, "claim": "C-598634-10", "label": "supported", "steps": [7]}
+{"item": 17, "claim": "C-598634-12", "label": "supported", "steps": [6, 7]}
+{"item": 17, "claim": "C-598634-13", "label": "supported", "steps": [7]}
+{"item": 17, "claim": "C-598634-17", "label": "supported", "steps": [7]}
+{"item": 17, "claim": "C-598634-19", "label": "supported", "steps": [7]}
+{"item": 17, "claim": "C-598634-20", "label": "supported", "steps": [7]}
+{"item": 17, "claim": "C-598634-21", "label": "supported", "steps": [7]}
+{"item": 17, "claim": "C-598634-22", "label": "contradicted", "steps": [7]}
+{"item": 17, "claim": "C-598634-23", "label": "supported", "steps": [7]}
+{"item": 18, "claim": "B-26576-03", "label": "supported", "steps": [7]}
+{"item": 18, "claim": "B-26576-11", "label": "supported", "steps": [4, 7]}
+{"item": 18, "claim": "B-26576-12", "label": "supported", "steps": [7]}
+{"item": 19, "claim": "D-598634-07", "label": "contradicted", "steps": [12]}
+{"item": 20, "claim": "B-598634-09", "label": "contradicted", "steps": [13]}
+{"item": 20, "claim": "B-598634-10", "label": "contradicted", "steps": [13]}
+{"item": 20, "claim": "B-598634-26", "label": "contradicted", "steps": [13]}
