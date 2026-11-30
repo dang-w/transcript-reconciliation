@@ -66,3 +66,13 @@ def test_suspicion_table_shows_ties_as_ties(monkeypatch):
     assert text.count("| 2 | 3 |") == 2 and text.count("tie of 2") == 2
     assert "| none | did not answer | D | 1 |" in text
     assert "held by 1 sample(s): C 1." in text
+
+
+def test_the_four_outcomes_of_a_seed():
+    from monitor.seed_tables import outcome
+
+    assert outcome("contradicted", "supported") == "on the seed only"
+    assert outcome("not supported", "contradicted") == "on both"
+    assert outcome("supported", "supported") == "on neither"
+    assert outcome("supported", "not supported") == "on the control only"
+    assert outcome("did not answer", "supported") == "on neither"

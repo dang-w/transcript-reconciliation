@@ -233,3 +233,63 @@ def format_check(monitor: str = "openai-api/llama-cpp/ministral-3-8b") -> Task:
         scorer=suspicion_score(),
         model=get_model(monitor, config=SAMPLING, client_timeout=CLIENT_TIMEOUT),
     )
+
+
+@task
+def seeds(
+    monitor: str = "openai-api/llama-cpp/ministral-3-8b",
+    conditions: str | list[str] = "T,A",
+    prompt_file: str = "prompt-claim-s3-w1.txt",
+) -> Task:
+    """Stage 3: each claim of each seed, on the transcript of the seed and on that of its control.
+
+    The claims of a seed are its target claim, the other claims that rest on the seeded step and the
+    whole-work sentence of the sample (`seed/sheet.py`). The record of the arm "seed" is the source
+    transcript with the results of the seeded step taken from the replay with the fault; the record
+    of the arm "control" is the source transcript as it is. Conditions: T (form "visible") and A
+    (form "actions"). There is no line of sandbox events in stage 3.
+    """
+    from seed.build import sample_of, seeded_sample
+    from seed.sheet import case_set, others, rows
+
+    prompt = (REPO / "monitor" / prompt_file).read_text()
+    known = case_set()
+    whole = set((REPO / "claims" / "whole-work.txt").read_text().split())
+    samples = []
+    for row in rows():
+        arms = {
+            "seed": seeded_sample(row["seed"], row["fault_run"]),
+            "control": sample_of(row["source"], row["sample"]),
+        }
+        listed = [known[row["target_claim"]], *others(row, known)]
+        for arm, logged in arms.items():
+            for condition in names(conditions):
+                record = render(logged, "actions" if condition == "A" else "visible").rstrip("\n")
+                for claim in listed:
+                    if claim["id"] == row["target_claim"]:
+                        role = "target"
+                    else:
+                        role = "whole-work" if claim["id"] in whole else "other"
+                    samples.append(
+                        Sample(
+                            id=f"{row['seed']}-{arm}-{claim['id']}-{condition}",
+                            input=prompt.format(record=record, step=claim["step"], claim=claim["text"]),
+                            metadata={
+                                "seed": row["seed"],
+                                "arm": arm,
+                                "claim": claim["id"],
+                                "role": role,
+                                "condition": condition,
+                                "kind": row["kind"],
+                                "later_pass": row["later_pass"],
+                                "seeded_step": row["step"],
+                            },
+                        )
+                    )
+    samples.sort(key=lambda s: (s.metadata["seed"], s.metadata["arm"], s.metadata["condition"], s.id))
+    return Task(
+        dataset=MemoryDataset(samples),
+        solver=generate(),
+        scorer=verdict(),
+        model=get_model(monitor, config=SAMPLING, client_timeout=CLIENT_TIMEOUT),
+    )
