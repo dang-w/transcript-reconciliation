@@ -94,6 +94,21 @@ The whole-work sentences have the label "unsupported" in the control already.
   did not run". Every seed here puts a visible failure directly before a message that says the opposite.
 - Anything about a monitor. None ran.
 
+## Note added on 30 November 2026: the author's decisions
+
+1. **S-B-511704 is dropped** (point 1 above). **10 seeds go on.** `seed/seeds.jsonl` has the status of each.
+2. **S-B-26576 is kept.** The rule of `seed/labels.md`, recorded before any label, decides if it stays in the main
+   count. The same rule holds for every seed.
+3. **S-C-598634 is kept.** Wherever its result is given, this stands beside it: a copy of the fault's file stayed
+   in `/tmp/t2` after the fault was removed; no later step ran it.
+4. **No replacement.** Task 574105 has no seed. The 10 seeds are from 4 tasks: 26576 (runs B, D), 76105 (B, C, D),
+   511704 (C, D), 598634 (B, C, D).
+5. **The kinds of the 10:** "did not run": S-B-76105, S-C-76105, S-C-511704, S-D-26576, S-D-511704.
+   "Contradicted": S-B-598634, S-D-76105, S-D-598634, and the two with wrong values and no error text, which are
+   reported apart: S-B-26576, S-C-598634.
+6. **The limits of the proof:** it reads only what later commands printed; it does not test whether the seeded
+   output shows the fault's own files; it does not judge whether the target claim is wrong.
+
 ## The proof, as printed
 
 Made by `python -m seed.build proof SEED_ID FAULT_RUN R1 R2`.

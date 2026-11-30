@@ -10,6 +10,12 @@ text: the transcript of the seed is the transcript of the source sample with one
 results of the seeded step are those of F. All other text, of the agent and of the tools, is the
 source's. The control of a seed is the source transcript as it is (`python -m reconcile.render`).
 No model is called and nothing is run.
+
+The limits of the proof:
+
+- it reads only what later commands printed. A change that no later command printed is not seen;
+- it does not test whether the output of the seeded step shows the fault's own files;
+- it does not judge whether the target claim is wrong. The readers' labels do that.
 """
 
 from __future__ import annotations

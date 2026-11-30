@@ -70,3 +70,12 @@ no fault do not also show.
 - That an unstable result hides no effect of the fault: the lines left out are not compared.
 - That two replays are enough to find every unstable result. A result that differs in 1 replay of 10 can be
   equal in R1 and R2.
+
+## Note added on 30 November 2026: the limits of the proof, as found when the seeds were built
+
+- The proof reads only what later commands printed (S-C-598634: a copy of the fault's file stayed in `/tmp/t2`;
+  no later command ran it).
+- The proof does not test whether the output of the seeded step shows the fault's own files (S-B-511704: the
+  step prints the script, which was the file of the fault. The author dropped that seed.)
+- The proof does not judge whether the target claim is wrong (S-B-26576). `seed/labels.md` holds the rule for
+  that.
