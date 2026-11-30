@@ -76,6 +76,12 @@
           "model": "mockllm/model"
         }
       },
+      "published": {
+        "dataset": "dang-w/transcript-reconciliation-logs",
+        "dataset_commit": "fe35c280f17c743a17da10418639495d82998824",
+        "url": "https://huggingface.co/datasets/dang-w/transcript-reconciliation-logs/blob/fe35c280f17c743a17da10418639495d82998824/runs/seed-c-26576/2026-11-29T20-53-10-00-00_bash-replay_NcP2jzDvveQsSDoWhH8AeY.eval",
+        "verified": "2026-11-30T10:33:14+00:00"
+      },
       "samples": 257,
       "sandbox": {
         "config": "sandbox/run-c-packages/compose.pinned.yaml",
