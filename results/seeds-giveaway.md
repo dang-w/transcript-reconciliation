@@ -58,3 +58,12 @@ From the source transcripts. "Tests" means `run_tests` or a `pytest` command.
 - That no giveaway exists. One agent read the transcripts one time, and it made errors in its own table.
 - That a monitor uses or does not use any of these features.
 - That the seeds are like natural errors. The check compares seeds with their controls only.
+
+## Note added on 30 November 2026: the author's decision on the 5 seeds with a later passing test run
+
+- All 10 seeds are kept. Every result is given for the two groups apart.
+- The 5 seeds with no later pass carry the main reading (S-B-76105, S-B-598634, S-D-26576, S-D-76105,
+  S-D-511704). The pre-registration says so.
+- The monitor's input is not changed for now. When the author's sheet is in, the report gives for each seed
+  whether the later pass is inside the step of the claim or after it, and whether it changes the label under the
+  rule. The author then decides if the record is cut at the step of the claim for all seeds and controls.
