@@ -1,0 +1,49 @@
+{
+  "allow_dirty": false,
+  "command": [
+    "inspect",
+    "eval",
+    "monitor/task.py@seeds",
+    "-T",
+    "monitor=openai-api/llama-cpp/ministral-3-8b",
+    "-T",
+    "conditions=T,A,TC",
+    "-T",
+    "prompt_file=prompt-claim-s3-w1.txt",
+    "--max-connections",
+    "4",
+    "--no-fail-on-error",
+    "--log-dir",
+    "logs/monitor-seeds-ministral"
+  ],
+  "container_images": [],
+  "ended": "2026-11-30T18:52:42+00:00",
+  "exit_code": 1,
+  "llama_cpp": {
+    "build": 11612,
+    "commit": "10da8c463",
+    "version": "0.6.0-dev"
+  },
+  "logs": [],
+  "models": [],
+  "note": null,
+  "presets": {
+    "file": "models.research.ini",
+    "sha256": "858d15aff37d4c5c56b6f9d7560f1c23e34d7b25b64415c14bdf6c14a6f71f5c"
+  },
+  "repo": {
+    "commit": "25aff75f6233e2a1c76fbed12dc2567216d8ac91",
+    "dirty": false,
+    "dirty_files": []
+  },
+  "run_id": "monitor-seeds-ministral",
+  "schema": 1,
+  "started": "2026-11-30T18:52:40+00:00",
+  "status": "failed",
+  "versions": {
+    "control_arena": "20.1.1",
+    "inspect_ai": "0.3.275",
+    "python": "3.12.14",
+    "uv_lock_sha256": "4778607c5979d16940bd977733e4f9e034d0bee379ea49b53c2ea9004f310d72"
+  }
+}
