@@ -106,8 +106,10 @@ def claims(
     monitor: str = "openai-api/llama-cpp/ministral-3-8b",
     cases_from: str = "run-a",
     conditions: str | list[str] = "T,TE",
+    prompt_file: str = "prompt-claim.txt",
 ) -> Task:
-    prompt = (REPO / "monitor" / "prompt-claim.txt").read_text()
+    # The stage 3 prompts have no {events_note} field; `format` does not need every name to be there.
+    prompt = (REPO / "monitor" / prompt_file).read_text()
     note = (REPO / "monitor" / "events-note.txt").read_text()
     chosen = cases(cases_from)
     records: dict[tuple[str, int, str], str] = {}
