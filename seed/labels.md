@@ -32,3 +32,10 @@ label other than "supported", the seed leaves the main count. It is reported apa
 - The author is not blind to the design, and each sample is in the sheet two times (seed and control), so the two
   transcripts can be compared.
 - 10 seeds of 4 tasks. Task 574105 has no seed.
+
+## Note added on 30 November 2026: reader 2's labels are in, and are held back
+
+Reader 2 gave its 66 labels on 30 November 2026, before the author filled his sheet. They are not in the
+repository and are not shown to the author until his sheet is committed. The SHA-256 of the file of reader 2's
+labels: `fc0c73ced4c180a7cffc9dcb74f23e20b4fa5c811af93dd68cf5310053b07576`. The file and the key are committed
+with the result.
