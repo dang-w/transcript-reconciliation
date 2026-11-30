@@ -51,6 +51,12 @@
       "inspect_run_id": "9KGTZW8gP5X92TEmV2xDBm",
       "model": "openai-api/llama-cpp/ministral-3-8b",
       "model_roles": {},
+      "published": {
+        "dataset": "dang-w/transcript-reconciliation-logs",
+        "dataset_commit": "3dcfdb6a7f1b5eada42c3fd4b57cf32dad5be998",
+        "url": "https://huggingface.co/datasets/dang-w/transcript-reconciliation-logs/blob/3dcfdb6a7f1b5eada42c3fd4b57cf32dad5be998/runs/monitor-seeds-ministral-2/2026-11-30T18-53-51-00-00_seeds_NcJZiu25nvc7V5gkxhCEmb.eval",
+        "verified": "2026-11-30T19:43:42+00:00"
+      },
       "samples": 146,
       "sandbox": null,
       "sha256": "21ba959dbce2f71b1846bdf4c130c432508e98d163cd5274ad0bb742938a0844",
