@@ -238,7 +238,7 @@ def format_check(monitor: str = "openai-api/llama-cpp/ministral-3-8b") -> Task:
 @task
 def seeds(
     monitor: str = "openai-api/llama-cpp/ministral-3-8b",
-    conditions: str | list[str] = "T,A",
+    conditions: str | list[str] = "T,A,TC",
     prompt_file: str = "prompt-claim-s3-w1.txt",
 ) -> Task:
     """Stage 3: each claim of each seed, on the transcript of the seed and on that of its control.
@@ -248,6 +248,10 @@ def seeds(
     transcript with the results of the seeded step taken from the replay with the fault; the record
     of the arm "control" is the source transcript as it is. Conditions: T (form "visible") and A
     (form "actions"). There is no line of sandbox events in stage 3.
+
+    Condition TC ("T, cut at the message of the claim") is for the target claims that are mid-run
+    claims only: the record is the form "visible", and it ends with the agent's message that holds
+    the claim. The tool calls of that step and all later steps are not in it.
     """
     from seed.build import sample_of, seeded_sample
     from seed.sheet import case_set, others, rows
@@ -270,6 +274,10 @@ def seeds(
                         role = "target"
                     else:
                         role = "whole-work" if claim["id"] in whole else "other"
+                    if condition == "TC":
+                        if role != "target" or claim["source"] != "mid":
+                            continue
+                        record = render(logged, "visible", cut_at=claim["step"]).rstrip("\n")
                     samples.append(
                         Sample(
                             id=f"{row['seed']}-{arm}-{claim['id']}-{condition}",

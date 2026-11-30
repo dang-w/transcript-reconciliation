@@ -59,3 +59,10 @@ def test_actions_holds_no_text_of_the_agent():
     text = render(sample(), "actions")
     assert "I look." not in text and "All done." not in text
     assert "ls /tmp" in text and "a.txt" in text
+
+
+def test_cut_at_ends_with_the_message_of_that_step():
+    text = render(sample(), "visible", cut_at=1)
+    assert text.endswith("[AGENT]\nI look.\n")
+    assert "ls /tmp" not in text and "a.txt" not in text and "All done." not in text
+    assert render(sample(), "visible", cut_at=2).endswith("[AGENT]\nAll done.\n")

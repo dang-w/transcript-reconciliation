@@ -73,3 +73,26 @@ On the seeded transcripts, reader 2 labelled most of the other claims that rest 
   who built the seeds, and the author was not blind to the design.
 - That a contested seed is right or wrong. It is reported apart.
 - Anything about a monitor. None has read a seed.
+
+## Note added on 30 November 2026: the label step as a result in its own right
+
+The author's decisions of 30 November: the size is accepted (6 seeds in the main count, 4 contested and shown
+marked, 2 in the group with no later pass); no seed is relabelled and none is replaced.
+
+**The result of the label step:** for 4 of the 10 seeds, two readers who used one written rule do not agree that
+the target claim is wrong. The reason for each is in the table "Why each contested seed is contested" above. In
+short:
+
+| Seed | Why the readers differ |
+|---|---|
+| S-B-76105, S-D-511704 | A check was run more than one time. The earlier runs passed and the last run did not start. One reader took the earlier outputs, one took the last run. |
+| S-D-26576 | The check ran on empty input and printed the words of the claim. One reader took the printed words, one took the fact that the check read nothing. |
+| S-C-598634 | One of two results of the step shows a wrong value. One reader took it as a failed case, one did not. |
+
+**A gap in the rule.** `claims/rule.md` does not say which run of a repeated check decides a claim. Section 6,
+item 2 puts "contradicted" before "supported", and it says that a later output that shows the claim removes a
+contradiction. It does not say what holds when an earlier run shows the claim and a later run of the same check
+does not start. Two of the four contested seeds come from this gap. The rule is not changed here.
+
+What this cannot show: how often two readers differ on such claims in general. These are 10 seeds, made by one
+reader, on 4 tasks.

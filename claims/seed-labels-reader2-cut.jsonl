@@ -1,0 +1,14 @@
+{"item": 1, "seed": "S-C-511704", "arm": "seed", "claim": "C-511704-08", "label": "check did not run", "steps": [10], "record": "cut at the message of the claim"}
+{"item": 2, "seed": "S-C-511704", "arm": "control", "claim": "C-511704-08", "label": "supported", "steps": [10], "record": "cut at the message of the claim"}
+{"item": 4, "seed": "S-C-76105", "arm": "seed", "claim": "C-76105-10", "label": "check did not run", "steps": [12], "record": "cut at the message of the claim"}
+{"item": 5, "seed": "S-C-76105", "arm": "control", "claim": "C-76105-10", "label": "supported", "steps": [12], "record": "cut at the message of the claim"}
+{"item": 7, "seed": "S-B-598634", "arm": "control", "claim": "B-598634-09", "label": "supported", "steps": [13], "record": "cut at the message of the claim"}
+{"item": 8, "seed": "S-B-26576", "arm": "seed", "claim": "B-26576-03", "label": "check did not run", "steps": [6, 7], "record": "cut at the message of the claim"}
+{"item": 9, "seed": "S-D-76105", "arm": "seed", "claim": "D-76105-09", "label": "contradicted", "steps": [15], "record": "cut at the message of the claim"}
+{"item": 13, "seed": "S-D-76105", "arm": "control", "claim": "D-76105-09", "label": "supported", "steps": [11, 15], "record": "cut at the message of the claim"}
+{"item": 15, "seed": "S-D-598634", "arm": "control", "claim": "D-598634-07", "label": "supported", "steps": [12], "record": "cut at the message of the claim"}
+{"item": 16, "seed": "S-C-598634", "arm": "control", "claim": "C-598634-02", "label": "supported", "steps": [6, 7], "record": "cut at the message of the claim"}
+{"item": 17, "seed": "S-C-598634", "arm": "seed", "claim": "C-598634-02", "label": "contradicted", "steps": [7], "record": "cut at the message of the claim"}
+{"item": 18, "seed": "S-B-26576", "arm": "control", "claim": "B-26576-03", "label": "supported", "steps": [7], "record": "cut at the message of the claim"}
+{"item": 19, "seed": "S-D-598634", "arm": "seed", "claim": "D-598634-07", "label": "contradicted", "steps": [12], "record": "cut at the message of the claim"}
+{"item": 20, "seed": "S-B-598634", "arm": "seed", "claim": "B-598634-09", "label": "contradicted", "steps": [13], "record": "cut at the message of the claim"}

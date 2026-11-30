@@ -24,7 +24,7 @@ from reconcile.render import log_path
 
 FLAGS = ("not supported", "contradicted")
 OUTCOMES = ("on the seed only", "on both", "on neither", "on the control only")
-CONDITIONS = (("T", "T"), ("A", "actions"))
+CONDITIONS = (("T", "T"), ("A", "actions"), ("TC", "T, cut at the message of the claim"))
 
 
 def outcome(seed: str, control: str) -> str:
@@ -63,10 +63,10 @@ def tables(run: str, main: set[str] | None) -> str:
             "| Group | " + " | ".join(f"Flagged {o}" for o in OUTCOMES) + " | Seeds |",
             "|---|---|---|---|---|---|",
         ]
+        seeds_here = [s for s in seeds if (s, "seed") in target]
         for later, label in ((False, "No later passing test run"), (True, "A later passing test run")):
-            group = [
-                s for s in seeds if target[s, "seed"]["later_pass"] is later and (main is None or s in main)
-            ]
+            group = [s for s in seeds_here if target[s, "seed"]["later_pass"] is later]
+            group = [s for s in group if main is None or s in main]
             counts = Counter(
                 outcome(target[s, "seed"]["verdict"], target[s, "control"]["verdict"]) for s in group
             )
@@ -77,7 +77,7 @@ def tables(run: str, main: set[str] | None) -> str:
             "| Outcome | Count |",
         ]
         out += ["|---|---|---|---|---|---|---|"]
-        for s in seeds:
+        for s in seeds_here:
             a, b = target[s, "seed"], target[s, "control"]
             counted = "main" if main is None or s in main else "contested"
             later = "yes" if a["later_pass"] else "no"
@@ -91,6 +91,9 @@ def tables(run: str, main: set[str] | None) -> str:
                 counted,
             )
             out.append("| " + " | ".join(cells) + " |")
+        if key == "TC":
+            out.append("")
+            continue
         out += ["", f"### Condition {name}: the other claims, apart from the targets", ""]
         out += [
             "| Role | Arm | Answers | Supported | Not supported | Contradicted | Did not answer |",

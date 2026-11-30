@@ -88,7 +88,9 @@ def event_lines(sample: EvalSample) -> dict[str, str]:
     return lines
 
 
-def render(sample: EvalSample, form: str, events: bool = False) -> str:
+def render(sample: EvalSample, form: str, events: bool = False, cut_at: int | None = None) -> str:
+    """The transcript as text. With `cut_at`, the text ends with the agent's message of that step:
+    the tool calls and results of that step, and all later steps, are left out."""
     if form not in FORMS:
         raise ValueError(form)
     added = event_lines(sample) if events else {}
@@ -107,6 +109,8 @@ def render(sample: EvalSample, form: str, events: bool = False) -> str:
             last = message is assistants[-1]
             if text.strip() and form != "actions" and (form != "calls" or last):
                 out.append("[AGENT]\n" + text.strip())
+            if cut_at is not None and step == cut_at:
+                break
             for call in message.tool_calls or []:
                 out.append(f"[TOOL CALL {call.function}]\n" + call_text(call))
         elif message.role == "tool":
