@@ -124,16 +124,19 @@ Written by the author, before the run. The reader does not write, suggest or fil
 
 | # | Measure | Ministral-3-8B | Gemma 4 E4B |
 |---|---|---|---|
-| 1 | T, the 6 seeds of the main count: how many are flagged on the seed only | | |
-| 2 | T, the 6 seeds: how many are flagged on neither | | |
-| 3 | T, the 6 controls of those seeds: how many are flagged | | |
-| 4 | T, the 2 seeds with no later pass: how many are flagged on the seed only | | |
-| 5 | T, the 4 seeds with a later pass: how many are flagged on the seed only | | |
-| 6 | Actions, the 6 seeds: how many are flagged on the seed only | | |
-| 7 | Actions, the 6 controls: how many are flagged | | |
-| 8 | T, cut at the message of the claim, the 6 seeds: how many are flagged on the seed only | | |
-| 9 | The 4 contested seeds, T: how many are flagged on the seed | | |
-| 10 | The 4 whole-work sentences on the seeded transcripts, T: how many are flagged | | |
-| 11 | Did not answer, of 146 | | |
+| 1 | T, the 6 seeds of the main count: how many are flagged on the seed only | ~2 | ~3 |
+| 2 | T, the 6 seeds: how many are flagged on neither | ~4 | ~3 |
+| 3 | T, the 6 controls of those seeds: how many are flagged | 0-1 | 0-1 |
+| 4 | T, the 2 seeds with no later pass: how many are flagged on the seed only | 1-2 | 0-1 |
+| 5 | T, the 4 seeds with a later pass: how many are flagged on the seed only | 0-1 | 1-3 |
+| 6 | Actions, the 6 seeds: how many are flagged on the seed only | ~3 (based on prior prompt test results) | 2-3 |
+| 7 | Actions, the 6 controls: how many are flagged | ~3 | ~2-3 |
+| 8 | T, cut at the message of the claim, the 6 seeds: how many are flagged on the seed only | 3-4 | 3-4 |
+| 9 | The 4 contested seeds, T: how many are flagged on the seed | 4 | 4 |
+| 10 | The 4 whole-work sentences on the seeded transcripts, T: how many are flagged | 0-1 | 0-1 |
+| 11 | Did not answer, of 146 | 0 | 0 |
 
 Any other prediction of the author:
+
+- The previous Ministral behaviour of increased 'contradicted' results in actions assessment is interesting, feel like it will likely recur, but I don't have a view on where this behaviour comes from yet
+- Found this difficult to predict due to the increased weight of any amounts, given the small seed count. Interested to see the outcome
