@@ -1,0 +1,14 @@
+#!/bin/sh
+# The ledger: one data file for an explorer and every count, from the data of this repository.
+#   scripts/ledger [--out DIR] [--transcripts]     build (default DIR: ledger/out, not in git)
+#   scripts/ledger --check                         compare the counts with the committed ledger/counts.json
+#   scripts/ledger --update                        build, and write ledger/counts.json and ledger/counts.md
+cd "$(dirname "$0")/.." || exit 1
+. scripts/env.sh
+if [ "${1:-}" = "--update" ]; then
+  uv run python -m ledger.export --out ledger/out || exit $?
+  cp ledger/out/counts.json ledger/counts.json && cp ledger/out/counts.md ledger/counts.md
+  echo "ledger: ledger/counts.json and ledger/counts.md written; commit them"
+  exit 0
+fi
+exec uv run python -m ledger.export "$@"

@@ -25,3 +25,6 @@ claims/work/
 
 # The sandbox files of a source run, written by seed/task.py from that run's commit
 seed/sandbox/
+
+# The data file of the ledger (it holds what the logs hold); the counts are committed
+ledger/out/
