@@ -47,6 +47,12 @@
       "inspect_run_id": "3gamhk3zW7r5Ty4Jf8LjxS",
       "model": "openai-api/llama-cpp/gemma-4-e4b",
       "model_roles": {},
+      "published": {
+        "dataset": "dang-w/transcript-reconciliation-logs",
+        "dataset_commit": "ddca4a28ad25e97c40468b98766987e194ed782d",
+        "url": "https://huggingface.co/datasets/dang-w/transcript-reconciliation-logs/blob/ddca4a28ad25e97c40468b98766987e194ed782d/runs/monitor-format-check-gemma/2026-11-27T09-19-02-00-00_format-check_hYAdsj2wjxT78uP9dZugWM.eval",
+        "verified": "2026-11-30T19:45:31+00:00"
+      },
       "samples": 1,
       "sandbox": null,
       "sha256": "91513fa69195573be6c5e6b4a164e1a29f2404f5b0cdde6d0dc994490e57c3c2",
