@@ -1,0 +1,61 @@
+{
+ "note": "Made by hand on 2 December 2026. For the pre-registrations of runs A to D the result file words each question differently from the pre-registration, so a prediction row and the row that scores it do not have the same first cell. Each list gives, for each row of the author's prediction tables in the order of the file, the number (from 0) of the row of the result file's prediction tables that scores it. The link is the only thing made by hand: every cell of a prediction and of an outcome is copied word for word by the export. In run D, row 3 of the table of 7 rows has no row of its own in the result file; the result file scores it in the row of the question about `sshd`, which names both entries.",
+ "results/run-a-replication-preregistration.md": [
+  0,
+  1
+ ],
+ "results/run-a-layer1-preregistration.md": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "results/run-b-step-limit-preregistration.md": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
+ "results/run-c-packages-preregistration.md": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13
+ ],
+ "results/run-d-hardened-preregistration.md": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  5,
+  9,
+  10,
+  11,
+  12
+ ]
+}
