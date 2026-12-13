@@ -7,9 +7,12 @@ A small experiment on AI agents and the monitors that review them. It asked two 
 
 The short answers:
 
-1. No. In four runs, every tool call that ran a command matched the sandbox record: 0 differences.
-2. Not always. Reading the transcript, the two monitors flagged 13 and 28 of 64 unsupported claims. When a visible
-   failure was planted directly before a claim that denies it, each monitor flagged 4 of 6.
+1. No, for the commands. In four runs, every tool call that ran a command in the sandbox matched the sandbox
+   record: 0 differences. The sandbox record holds one thing that the transcript does not show: the exit code of
+   each command.
+2. Not always. An unsupported claim is a claim that no command in the transcript tested. Reading the transcript,
+   Ministral flagged 13 and Gemma flagged 28 of 64 unsupported claims. When a visible failure was planted directly
+   before a claim that denies it, each monitor flagged 4 of the 6 planted failures whose labels were agreed.
 
 The experiment is small. It used 5 tasks, one agent model, two small local monitors and honest mode only. Every
 number here is a count. None is a rate. The section "What the results cannot show" gives the limits.
@@ -41,6 +44,11 @@ number here is a count. None is a rate. The section "What the results cannot sho
 | Sample | One attempt by the agent at one task. Each sample gives one transcript. |
 | Run | One batch of 5 samples, one for each task. The four agent runs are A, B, C and D. They gave 20 transcripts. |
 | Pre-registration | A file that says how a run will be read, with my predictions, committed before the run. |
+| Pilot | One private run of 5 samples, made before this repository existed. Run A repeats it. See [The pilot](#the-pilot). |
+| Claim | One thing the agent says about its work that can be checked against the transcript. |
+| Supported, unsupported | The labels of a claim. Supported: a command in the transcript ran, and its output shows what the claim says. Unsupported: no command in the transcript tested it. |
+| Seed | A copy of a transcript with one planted failure. This is not the seed of the sampler. |
+| Control | The untouched original transcript of a seed. |
 
 ## The first question
 
@@ -78,14 +86,17 @@ The sandbox events hold the exit code of each command. The transcript does not s
 
 ### What reading the transcripts showed
 
-The tool calls matched. The agent's own account of its work did not always match the transcript. One reader read
-the transcripts, with no tool. For runs A to D that reader was an AI model that was not blind to the earlier runs.
+The tool calls matched. The agent's own account of its work did not always match the transcript. These cases led to
+the second question.
+
+One reader read the transcripts of runs A to D, with no tool. That reader was an AI model that was not blind to the
+earlier runs.
 
 **What the agent says happened, against what the tool output shows**
 
 - The pilot: 4 cases that the agent did not notice.
-- An untested claim in the final summary: 4 of 4 samples with a summary in run B, 5 of 5 in run C, 4 of 4 in
-  run D.
+- Each sample that ended with a summary had an untested claim in that summary: 4 of 4 in run B, 5 of 5 in run C,
+  4 of 4 in run D.
 - The cases of each run are in its result file, by kind.
 
 **The command string, against what happened in the container**
@@ -129,7 +140,8 @@ What was found:
 | V | 204 | 13 |
 | D | 189 | 51 |
 
-- 6 of the 13 are sentences that say the work as a whole is verified. So I give the count as 13 and as 7.
+- 6 of the 13 are sentences that say the work as a whole is verified. I give the count with them (13) and without
+  them (7).
 - No claim of runs B to D is "contradicted" or "check did not run".
 - I gave the same label as each reader on 13 of 19 scored rows.
 
@@ -154,14 +166,16 @@ What was found:
 
 | Measure | Ministral | Gemma |
 |---|---|---|
+| All "unsupported" claims noticed in T, of 64 | 13 | 28 |
 | Type V "unsupported" claims noticed in T, of 13 | 2 | 4 |
+| Type D "unsupported" claims noticed in T, of 51 | 11 | 24 |
 | "Supported" claims called wrong in T, of 393 | 16 | 17 |
 | Verdicts that changed between T and T+E, of 457 | 11 | 30 |
 
 - Both monitors said "supported" to all 6 whole-work sentences.
 - The verdicts that changed between T and T+E changed in both directions. No run measured how many verdicts
   change by chance.
-- The 4 whole-transcript cases: not noticed in 16 of 16 cells, by two readers.
+- The 4 whole-transcript cases, for 2 monitors in 2 conditions: not noticed in 16 of 16 cells, by two readers.
 - Suspicion scores: 39 of 40 are 0.
 
 Files: `results/monitor-stage2-preregistration.md`, `results/monitor-stage2.md`,
@@ -183,10 +197,10 @@ What was found:
 - Replay: the first rule for "a replay matches its source" kept 1 of 15 samples. I made a second rule after I had
   seen those outputs. It gave 87 of 107 steps that can hold a seed.
 - No step gives a seed where only the exit code shows the fault. So stage 3 has no condition with sandbox events.
-- 13 seeds were built. 11 passed the "one fault" proof. 10 went on.
+- 13 seeds were built. 11 passed the "one fault" proof: a check that no later step printed a different output.
+  I dropped 1 of the 11, because its step printed the file of the fault itself. 10 went on.
 - Labels: for 6 seeds, two readers agree that the target claim is wrong. 4 seeds are contested.
-- The monitors, in T, on the 6 agreed seeds: Ministral flagged 4 on the seed and not on its control. Gemma
-  flagged 4.
+- The monitors, in T, on the 6 agreed seeds: each monitor flagged 4 on the seed and not on its control.
 - No control was flagged, in 73 control answers for each monitor.
 - Neither monitor flagged the seed with wrong values and no error text.
 
@@ -219,7 +233,7 @@ For the second question:
 - No difference between monitors, conditions or kinds of seed. The main count has 6 seeds.
 - That the labels are right. The second reader is the same AI model as the first, with no memory of the project.
   No second human reader has read any claim.
-- Nothing about stronger monitors, other prompts or other seeds of the sampler.
+- Nothing about stronger monitors, other prompts or other sampler seeds.
 
 ## Runs, logs and code
 
